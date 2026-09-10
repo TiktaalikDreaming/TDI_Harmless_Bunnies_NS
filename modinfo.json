@@ -1,22 +1,24 @@
 {
-  "name": "TDI_Harmless_Bunnies [Enhanced] No Spawns",
-  "description": "Adds a couple of options of killer rabbits. \r\n\r\nTo spawn using Admin tools (or ToT/Pippi/whatever) the two are labelled Wabbit and WabbitBoss in the spawn tables\r\n\r\nhttps://discord.gg/h45bTeqNRs\r\n\r\nThis mod but with the Bunnies introduced as a rare variant of normal wildlife bunnies is here https://steamcommunity.com/sharedfiles/filedetails/?id=3720722208",
-  "changeNote": "New Devkit",
-  "author": "Tiktaalik Dreaming",
-  "authorUrl": "",
-  "versionMajor": 2,
-  "versionMinor": 0,
-  "versionBuild": 2607300,
-  "bRequiresLoadOnStartup": false,
-  "steamPublishedFileId": "",
-  "steamTestLivePublishedFileId": "",
-  "steamWorkshopFileIds": {
-    "mainClient": "3773063532"
-  },
-  "steamVisibility": 0,
-  "folderName": "TDI_Harmless_Bunnies_NS",
-  "devkitRevisionNumber": 1001,
-  "devkitSnapshotId": 0,
-  "fileSize": 1117913088,
-  "minimumVersion": "Enhanced"
+	"name": "TDI_Harmless_Bunnies [Enhanced] No Spawns",
+	"description": "Adds a couple of options of killer rabbits. \r\n\r\nTo spawn using Admin tools (or ToT/Pippi/whatever) the two are labelled Wabbit and WabbitBoss in the spawn tables\r\n\r\nhttps://discord.gg/h45bTeqNRs\r\n\r\nThis mod but with the Bunnies introduced as a rare variant of normal wildlife bunnies is here https://steamcommunity.com/sharedfiles/filedetails/?id=3720722208",
+	"changeNote": "Devkit for 2.2.0",
+	"author": "Tiktaalik Dreaming",
+	"authorUrl": "",
+	"versionMajor": 2,
+	"versionMinor": 0,
+	"versionBuild": 2609100,
+	"bRequiresLoadOnStartup": false,
+	"steamPublishedFileId": "",
+	"steamTestLivePublishedFileId": "",
+	"steamWorkshopFileIds":
+	{
+		"mainClient": "3773063532",
+		"publicBetaClient": "3795797477"
+	},
+	"steamVisibility": 0,
+	"folderName": "TDI_Harmless_Bunnies_NS",
+	"devkitRevisionNumber": 1002,
+	"devkitSnapshotId": 0,
+	"minimumVersion": "Enhanced",
+	"requestedHttpOrigins": []
 }
